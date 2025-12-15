@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "889902364304",
+    "firebase_url": "https://babao---ipt-default-rtdb.firebaseio.com",
+    "project_id": "babao---ipt",
+    "storage_bucket": "babao---ipt.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:889902364304:android:c1cc50150ea2ba3737ca15",
+        "android_client_info": {
+          "package_name": "com.example.babao_ipt"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "889902364304-qbhq73gpti5pvt7fn5k7ok2d42cjptap.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.babao_ipt",
+            "certificate_hash": "725e34d4e1aea990a81134dceef48bc3b1f09a13"
+          }
+        },
+        {
+          "client_id": "889902364304-ld7f42kds3knj0gmde5h0ncoahko047o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvWyQW_g7Ui7hpUgGmr1PYWEMJOlFDNdc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "889902364304-ld7f42kds3knj0gmde5h0ncoahko047o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
