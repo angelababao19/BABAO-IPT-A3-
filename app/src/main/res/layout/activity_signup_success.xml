@@ -9,38 +9,19 @@
     tools:context=".SignupSuccess">
 
     <TextView
-        android:id="@+id/textView2"
-        android:layout_width="360dp"
-        android:layout_height="74dp"
-        android:layout_marginTop="45dp"
-        android:layout_marginBottom="100dp"
-        android:fontFamily="sans-serif"
-        android:text="You can now relax and enjoy your\nepersonalized exploration."
-        android:textAlignment="center"
-        android:textAllCaps="false"
-        android:textColor="#fff"
-        android:textSize="20sp"
-        android:textStyle="normal"
-        app:layout_constraintBottom_toTopOf="@+id/enter_btn"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.492"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView1" />
-
-    <TextView
         android:id="@+id/textView1"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="296dp"
-        android:layout_marginBottom="21dp"
+        android:layout_marginTop="350dp"
+        android:layout_marginBottom="30dp"
         android:fontFamily="sans-serif"
         android:text="Your account was\nsuccessfully created!"
+        android:textAlignment="center"
         android:textAllCaps="false"
         android:textColor="#fff"
-        android:textSize="40sp"
+        android:textSize="35sp"
         android:textStyle="bold"
-        android:textAlignment="center"
-        app:layout_constraintBottom_toTopOf="@+id/textView2"
+        app:layout_constraintBottom_toTopOf="@+id/enter_btn"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -49,18 +30,19 @@
         android:id="@+id/enter_btn"
         android:layout_width="350dp"
         android:layout_height="60dp"
-        android:layout_marginBottom="312dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="200dp"
         android:background="@drawable/btn1"
         android:fontFamily="sans-serif"
-        android:text="Explore Now  ➔"
+        android:text="Start Now  ➔"
         android:textAllCaps="false"
         android:textColor="#000"
         android:textSize="20sp"
         android:textStyle="bold"
-        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/textView4"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.493"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView1" />
 
     <TextView
         android:id="@+id/textView4"
@@ -75,13 +57,13 @@
         android:textStyle="normal"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.495"
         app:layout_constraintStart_toStartOf="parent" />
 
     <TextView
         android:id="@+id/termstext"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
         android:layout_marginBottom="52dp"
         android:fontFamily="sans-serif"
         android:text="Terms and Privacy Policy"
@@ -91,7 +73,7 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.497"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView4" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,9 +1,46 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme. -->
-    <style name="Base.Theme.BABAOIPT" parent="Theme.AppCompat.Light.NoActionBar">
+    <style name="Base.Theme.BABAOIPT" parent="Theme.Material3.DayNight.NoActionBar">
         <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/white</item>
         <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
     </style>
+
+    <!-- In res/values/themes.xml -->
+    <style name="CustomDatePickerDialogTheme" parent="ThemeOverlay.Material3.Dialog">
+        <item name="colorSurface">#483D8B</item> <!-- Dialog background color -->
+        <item name="colorPrimary">#FF69B4</item> <!-- Header background and selected day color -->
+        <item name="colorOnPrimary">@color/white</item> <!-- Header text color -->
+        <item name="colorOnSurface">@color/white</item> <!-- Calendar day numbers color -->
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">#D1C4E9</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/PositiveButtonStyle</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/NegativeButtonStyle</item>
+    </style>
+
+    <style name="PositiveButtonStyle" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">#FF69B4</item>
+    </style>
+
+    <style name="NegativeButtonStyle" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">#D1C4E9</item>
+    </style>
+
+    <!-- In res/values/themes.xml -->
+
+    <!-- Add this new style for your SearchView -->
+    <style name="SearchViewTheme" parent="Widget.AppCompat.SearchView">
+        <!-- This sets the color for the main text you type -->
+        <item name="android:textColorPrimary">@color/white</item>
+
+        <!-- This sets the color of the hint text ("Search tasks...") -->
+        <item name="android:textColorHint">#B0B0B0</item>
+
+        <!-- This sets the color of the search icon, close icon, etc. -->
+        <item name="android:tint">@color/white</item>
+    </style>
+
 
     <style name="Theme.BABAOIPT" parent="Base.Theme.BABAOIPT" />
 </resources>

@@ -26,8 +26,8 @@
         android:id="@+id/textView1"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="100dp"
-        android:layout_marginBottom="29dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginBottom="20dp"
         android:fontFamily="sans-serif"
         android:text="Create new account"
         android:textAllCaps="false"
@@ -43,24 +43,25 @@
         android:id="@+id/textView2"
         android:layout_width="363dp"
         android:layout_height="49dp"
-        android:layout_marginBottom="30dp"
+        android:layout_marginBottom="25dp"
         android:fontFamily="sans-serif"
-        android:text="Creating new free account helps your\n exploration way easier."
+        android:text="Creating new free account helps you\n track tasks way easier."
         android:textAlignment="center"
         android:textAllCaps="false"
         android:textColor="#fff"
         android:textSize="20sp"
         android:textStyle="normal"
-        app:layout_constraintBottom_toTopOf="@+id/EmailAddress"
+        app:layout_constraintBottom_toTopOf="@+id/signupEmail"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/textView1" />
 
     <EditText
-        android:id="@+id/EmailAddress"
-        android:layout_width="321dp"
-        android:layout_height="44dp"
-        android:layout_marginBottom="12dp"
+        android:id="@+id/signupEmail"
+        android:layout_width="322dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="7dp"
         android:background="@drawable/edittext"
         android:ems="10"
         android:hint="Email Address"
@@ -72,12 +73,14 @@
         app:layout_constraintBottom_toTopOf="@+id/textInputLayout"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.509"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textView2" />
 
     <Button
         android:id="@+id/signup_btn"
         android:layout_width="350dp"
         android:layout_height="60dp"
+        android:layout_marginTop="10dp"
         android:layout_marginBottom="304dp"
         android:background="@drawable/btn1"
         android:fontFamily="sans-serif"
@@ -88,7 +91,8 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent" />
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputLayout1" />
 
     <TextView
         android:id="@+id/textView3"
@@ -96,7 +100,7 @@
         android:layout_height="30dp"
         android:layout_marginBottom="168dp"
         android:fontFamily="sans-serif"
-        android:text="───── Or Sign up With ─────"
+        android:text="─────────   Or   ─────────"
         android:textAlignment="center"
         android:textAllCaps="false"
         android:textColor="#fff"
@@ -109,61 +113,40 @@
         app:layout_constraintTop_toBottomOf="@+id/signup_btn"
         app:layout_constraintVertical_bias="0.401" />
 
-    <LinearLayout
-        android:id="@+id/linearLayout"
-        android:layout_width="299dp"
-        android:layout_height="57dp"
-        android:layout_marginTop="16dp"
-        android:layout_marginBottom="76dp"
-        android:gravity="center"
-        android:orientation="horizontal"
-        app:layout_constraintBottom_toTopOf="@+id/textView4"
+    <Button
+        android:id="@+id/google_btn"
+        android:layout_width="350dp"
+        android:layout_height="65dp"
+        android:layout_marginBottom="130dp"
+        android:backgroundTint="@color/transparent"
+        android:drawableLeft="@drawable/drawable_google_button_icon"
+        android:drawablePadding="4dp"
+        android:fontFamily="sans-serif"
+        android:gravity="center_vertical|start"
+        android:paddingLeft="70dp"
+        android:paddingRight="16dp"
+        android:text="Sign up with Google"
+        android:textAllCaps="false"
+        android:textColor="#fff"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:cornerRadius="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.503"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/textView3">
-
-        <ImageView
-            android:id="@+id/facebook_btn"
-            android:layout_width="50dp"
-            android:layout_height="50dp"
-            android:layout_margin="10dp"
-            android:background="@drawable/socialmedia"
-            android:src="@drawable/img_3" />
-
-        <ImageView
-            android:id="@+id/google_btn"
-            android:layout_width="50dp"
-            android:layout_height="50dp"
-            android:layout_margin="10dp"
-            android:background="@drawable/socialmedia"
-            android:src="@drawable/img_2" />
-
-        <ImageView
-            android:id="@+id/linkedin_btn"
-            android:layout_width="50dp"
-            android:layout_height="50dp"
-            android:layout_margin="10dp"
-            android:background="@drawable/socialmedia"
-            android:src="@drawable/img_4" />
-
-        <ImageView
-            android:id="@+id/github_btn"
-            android:layout_width="50dp"
-            android:layout_height="50dp"
-            android:layout_margin="10dp"
-            android:background="@drawable/socialmedia"
-            android:src="@drawable/img_5" />
-
-    </LinearLayout>
+        app:layout_constraintTop_toBottomOf="@+id/textView3"
+        app:layout_constraintVertical_bias="0.74"
+        app:strokeColor="@color/white"
+        app:strokeWidth="2dp" />
 
     <TextView
         android:id="@+id/textView4"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginEnd="40dp"
         android:layout_marginBottom="56dp"
         android:fontFamily="sans-serif"
-        android:text="Don’t have an account?"
+        android:text="Already have an account?"
         android:textAllCaps="false"
         android:textColor="#fff"
         android:textSize="20sp"
@@ -177,6 +160,7 @@
         android:id="@+id/logintext"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
         android:layout_marginBottom="56dp"
         android:fontFamily="sans-serif"
         android:text=" Log in"
@@ -193,16 +177,18 @@
         android:id="@+id/textInputLayout"
         android:layout_width="321dp"
         android:layout_height="56dp"
-        android:layout_marginBottom="12dp"
-        android:textColorHint="@color/white"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        app:hintEnabled="false"
         app:layout_constraintBottom_toTopOf="@+id/textInputLayout1"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.49"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/signupEmail"
         app:passwordToggleEnabled="true"
         app:passwordToggleTint="@color/white">
 
         <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/signupPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/edittext"
@@ -212,26 +198,25 @@
             android:padding="10dp"
             android:textColor="@color/white"
             android:textColorHint="@color/white"
-            android:textSize="20sp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/EmailAddress" />
+            android:textSize="20sp"/>
     </com.google.android.material.textfield.TextInputLayout>
 
     <com.google.android.material.textfield.TextInputLayout
         android:id="@+id/textInputLayout1"
         android:layout_width="321dp"
         android:layout_height="56dp"
-        android:layout_marginBottom="44dp"
-        android:textColorHint="@color/white"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="15dp"
+        app:hintEnabled="false"
         app:layout_constraintBottom_toTopOf="@+id/signup_btn"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.49"
         app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputLayout"
         app:passwordToggleEnabled="true"
         app:passwordToggleTint="@color/white">
 
         <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/signupConfirm"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:background="@drawable/edittext"
@@ -241,10 +226,7 @@
             android:padding="10dp"
             android:textColor="@color/white"
             android:textColorHint="@color/white"
-            android:textSize="20sp"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@+id/EmailAddress" />
+            android:textSize="20sp"/>
     </com.google.android.material.textfield.TextInputLayout>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

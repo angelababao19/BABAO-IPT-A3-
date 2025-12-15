@@ -5,6 +5,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.ImageView;
+import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -14,8 +15,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 public class ResetSuccess extends AppCompatActivity {
 
-    ImageView goback;
-    private Button sendbtn;
+    TextView terms;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -23,19 +23,18 @@ public class ResetSuccess extends AppCompatActivity {
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_reset_success);
 
-        goback = findViewById(R.id.goBack);
-        goback.setOnClickListener((v) -> {
-            Intent intent = new Intent(ResetSuccess.this, ResetPage.class);
+        Button backToLoginBtn = findViewById(R.id.reset_success_btn); // Use your actual button ID
+
+        backToLoginBtn.setOnClickListener(v -> {
+            Intent intent = new Intent(ResetSuccess.this, LoginPage.class);
             startActivity(intent);
+            finish(); // Close this success page
         });
 
-        sendbtn = findViewById(R.id.enter_btn);
-        sendbtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent = new Intent(ResetSuccess.this, LoginPage.class);
-                startActivity(intent);
-            }
+        terms = findViewById(R.id.termstext);
+        terms.setOnClickListener((v) -> {
+            Intent intent = new Intent(ResetSuccess.this, TermsPage.class);
+            startActivity(intent);
         });
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
